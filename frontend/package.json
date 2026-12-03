@@ -18,10 +18,10 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.9",
-		"@rsbuild/core": "^2.3.6",
+		"@rsbuild/core": "^2.3.7",
 		"@rsbuild/plugin-react": "^2.1.1",
-		"@rspack/cli": "^2.3.4",
-		"@rspack/core": "^2.3.4",
+		"@rspack/cli": "^2.3.5",
+		"@rspack/core": "^2.3.5",
 		"@rspack/dev-server": "^2.2.3",
 		"@rspack/plugin-react-refresh": "^2.0.3",
 		"@testing-library/jest-dom": "^8.0.0",
