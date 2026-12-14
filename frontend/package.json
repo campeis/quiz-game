@@ -18,7 +18,7 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.10",
-		"@rsbuild/core": "^2.3.9",
+		"@rsbuild/core": "^2.3.10",
 		"@rsbuild/plugin-react": "^2.1.1",
 		"@rspack/cli": "^2.3.7",
 		"@rspack/core": "^2.3.7",
