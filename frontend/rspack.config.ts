@@ -1,7 +1,7 @@
 import path from "node:path";
 import { defineConfig } from "@rspack/cli";
 import { rspack } from "@rspack/core";
-import { ReactRefreshRspackPlugin } from '@rspack/plugin-react-refresh';
+import { ReactRefreshRspackPlugin } from "@rspack/plugin-react-refresh";
 
 const isDev = process.env.NODE_ENV === "development";
 

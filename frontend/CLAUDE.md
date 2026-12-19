@@ -1,6 +1,7 @@
 # Frontend Development Guidelines
 
 ## Tech Stack
+
 - **Language**: TypeScript 5.x
 - **Framework**: React 19
 - **Bundler**: Rspack

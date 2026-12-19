@@ -18,12 +18,7 @@ import {
 } from "../services/messages";
 
 export type GamePhase =
-	| "lobby"
-	| "starting"
-	| "question"
-	| "question_ended"
-	| "finished"
-	| "paused";
+	"lobby" | "starting" | "question" | "question_ended" | "finished" | "paused";
 
 export interface GameState {
 	phase: GamePhase;

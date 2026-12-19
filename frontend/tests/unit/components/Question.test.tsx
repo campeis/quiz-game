@@ -74,7 +74,12 @@ describe("Question", () => {
 		render(
 			<Question
 				{...defaultProps}
-				answerResult={{ correct: true, points_awarded: 1000, correct_index: 2, streak_multiplier: 1.0 }}
+				answerResult={{
+					correct: true,
+					points_awarded: 1000,
+					correct_index: 2,
+					streak_multiplier: 1.0,
+				}}
 			/>,
 		);
 
@@ -86,7 +91,12 @@ describe("Question", () => {
 		render(
 			<Question
 				{...defaultProps}
-				answerResult={{ correct: false, points_awarded: 0, correct_index: 2, streak_multiplier: 1.0 }}
+				answerResult={{
+					correct: false,
+					points_awarded: 0,
+					correct_index: 2,
+					streak_multiplier: 1.0,
+				}}
 			/>,
 		);
 
@@ -108,11 +118,7 @@ describe("Question", () => {
 
 	it("shows streak multiplier in answer result when scoringRule is streak_bonus", () => {
 		render(
-			<Question
-				{...defaultProps}
-				scoringRule="streak_bonus"
-				answerResult={streakAnswerResult}
-			/>,
+			<Question {...defaultProps} scoringRule="streak_bonus" answerResult={streakAnswerResult} />,
 		);
 
 		expect(screen.getByText("×1.5 streak")).toBeInTheDocument();
@@ -123,7 +129,12 @@ describe("Question", () => {
 			<Question
 				{...defaultProps}
 				scoringRule="fixed_score"
-				answerResult={{ correct: true, points_awarded: 1000, correct_index: 2, streak_multiplier: 1.0 }}
+				answerResult={{
+					correct: true,
+					points_awarded: 1000,
+					correct_index: 2,
+					streak_multiplier: 1.0,
+				}}
 			/>,
 		);
 
@@ -135,7 +146,12 @@ describe("Question", () => {
 			<Question
 				{...defaultProps}
 				scoringRule="streak_bonus"
-				answerResult={{ correct: false, points_awarded: 0, correct_index: 2, streak_multiplier: 1.5 }}
+				answerResult={{
+					correct: false,
+					points_awarded: 0,
+					correct_index: 2,
+					streak_multiplier: 1.5,
+				}}
 			/>,
 		);
 
@@ -147,7 +163,12 @@ describe("Question", () => {
 			<Question
 				{...defaultProps}
 				scoringRule="streak_bonus"
-				answerResult={{ correct: true, points_awarded: 1000, correct_index: 2, streak_multiplier: 1.0 }}
+				answerResult={{
+					correct: true,
+					points_awarded: 1000,
+					correct_index: 2,
+					streak_multiplier: 1.0,
+				}}
 			/>,
 		);
 
@@ -205,7 +226,12 @@ describe("Question", () => {
 			<Question
 				{...defaultProps}
 				scoringRule="position_race"
-				answerResult={{ correct: false, points_awarded: 0, correct_index: 2, streak_multiplier: 1.0 }}
+				answerResult={{
+					correct: false,
+					points_awarded: 0,
+					correct_index: 2,
+					streak_multiplier: 1.0,
+				}}
 			/>,
 		);
 
@@ -218,7 +244,13 @@ describe("Question", () => {
 			<Question
 				{...defaultProps}
 				scoringRule="fixed_score"
-				answerResult={{ correct: true, points_awarded: 1000, correct_index: 2, streak_multiplier: 1.0, position: 1 }}
+				answerResult={{
+					correct: true,
+					points_awarded: 1000,
+					correct_index: 2,
+					streak_multiplier: 1.0,
+					position: 1,
+				}}
 			/>,
 		);
 

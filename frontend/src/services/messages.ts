@@ -109,11 +109,7 @@ export interface TimeLimitSetPayload {
 // === Scoring Rule Types ===
 
 export type ScoringRuleName =
-	| "stepped_decay"
-	| "linear_decay"
-	| "fixed_score"
-	| "streak_bonus"
-	| "position_race";
+	"stepped_decay" | "linear_decay" | "fixed_score" | "streak_bonus" | "position_race";
 
 export interface SetScoringRulePayload {
 	rule: ScoringRuleName;

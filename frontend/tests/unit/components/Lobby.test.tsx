@@ -98,9 +98,7 @@ describe("Lobby — scoring rule selector", () => {
 			/>,
 		);
 
-		expect(
-			screen.getByRole("option", { name: /streak bonus/i }),
-		).toBeInTheDocument();
+		expect(screen.getByRole("option", { name: /streak bonus/i })).toBeInTheDocument();
 	});
 
 	it("calls onScoringRuleChange with 'streak_bonus' when Streak Bonus is selected", () => {
@@ -142,9 +140,7 @@ describe("Lobby — question time limit", () => {
 	it("does NOT render time limit input when isHost is false", () => {
 		render(<Lobby joinCode="ABCD" gameState={emptyGameState} isHost={false} />);
 
-		expect(
-			screen.queryByRole("group", { name: /question time limit/i }),
-		).not.toBeInTheDocument();
+		expect(screen.queryByRole("group", { name: /question time limit/i })).not.toBeInTheDocument();
 	});
 
 	it("shows error message when value is below minimum (9)", () => {

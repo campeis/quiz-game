@@ -13,16 +13,12 @@ describe("useReducedMotion", () => {
 				matches: false,
 				media: query,
 				onchange: null,
-				addEventListener: vi.fn(
-					(_event: string, cb: (e: { matches: boolean }) => void) => {
-						listeners.push(cb);
-					},
-				),
-				removeEventListener: vi.fn(
-					(_event: string, cb: (e: { matches: boolean }) => void) => {
-						listeners = listeners.filter((l) => l !== cb);
-					},
-				),
+				addEventListener: vi.fn((_event: string, cb: (e: { matches: boolean }) => void) => {
+					listeners.push(cb);
+				}),
+				removeEventListener: vi.fn((_event: string, cb: (e: { matches: boolean }) => void) => {
+					listeners = listeners.filter((l) => l !== cb);
+				}),
 				dispatchEvent: vi.fn(),
 			};
 			return mql;
@@ -63,11 +59,9 @@ describe("useReducedMotion", () => {
 		const mql = {
 			matches: false,
 			media: "(prefers-reduced-motion: reduce)",
-			addEventListener: vi.fn(
-				(_event: string, cb: (e: { matches: boolean }) => void) => {
-					listeners.push(cb);
-				},
-			),
+			addEventListener: vi.fn((_event: string, cb: (e: { matches: boolean }) => void) => {
+				listeners.push(cb);
+			}),
 			removeEventListener: vi.fn(),
 		};
 		mockMatchMedia.mockReturnValue(mql);

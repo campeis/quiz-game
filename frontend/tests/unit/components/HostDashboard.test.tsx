@@ -122,14 +122,21 @@ describe("HostDashboard", () => {
 
 describe("HostDashboard — End Question button", () => {
 	it("renders End Question button when phase is question", () => {
-		render(<HostDashboard gameState={makeGameState({ phase: "question" })} onEndQuestion={vi.fn()} />);
+		render(
+			<HostDashboard gameState={makeGameState({ phase: "question" })} onEndQuestion={vi.fn()} />,
+		);
 
 		expect(screen.getByRole("button", { name: /end question/i })).toBeInTheDocument();
 	});
 
 	it("calls onEndQuestion when End Question button is clicked", () => {
 		const onEndQuestion = vi.fn();
-		render(<HostDashboard gameState={makeGameState({ phase: "question" })} onEndQuestion={onEndQuestion} />);
+		render(
+			<HostDashboard
+				gameState={makeGameState({ phase: "question" })}
+				onEndQuestion={onEndQuestion}
+			/>,
+		);
 
 		fireEvent.click(screen.getByRole("button", { name: /end question/i }));
 
@@ -137,7 +144,12 @@ describe("HostDashboard — End Question button", () => {
 	});
 
 	it("does not render End Question button when phase is question_ended", () => {
-		render(<HostDashboard gameState={makeGameState({ phase: "question_ended" })} onEndQuestion={vi.fn()} />);
+		render(
+			<HostDashboard
+				gameState={makeGameState({ phase: "question_ended" })}
+				onEndQuestion={vi.fn()}
+			/>,
+		);
 
 		expect(screen.queryByRole("button", { name: /end question/i })).not.toBeInTheDocument();
 	});
