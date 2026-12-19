@@ -5,21 +5,21 @@ updates:
     schedule:
       interval: daily
     cooldown:
-      default-days: 2
+      default-days: 7
 
   - package-ecosystem: cargo
     directory: /backend
     schedule:
       interval: daily
     cooldown:
-      default-days: 2
+      default-days: 7
 
   - package-ecosystem: npm
     directory: /frontend
     schedule:
       interval: daily
     cooldown:
-      default-days: 2
+      default-days: 7
     groups:
       rs-pack:
         patterns:
@@ -31,4 +31,4 @@ updates:
     schedule:
       interval: daily
     cooldown:
-      default-days: 2
+      default-days: 7
