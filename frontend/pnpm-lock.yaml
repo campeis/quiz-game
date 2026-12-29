@@ -61,8 +61,8 @@ importers:
         specifier: ^11.0.8
         version: 11.0.8(@types/react@19.3.4)(react@19.3.1)
       storybook-react-rsbuild:
-        specifier: ^4.0.1
-        version: 4.0.1(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.8(@types/react@19.3.4)(react@19.3.1))(typescript@7.1.2)
+        specifier: ^4.0.2
+        version: 4.0.2(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.8(@types/react@19.3.4)(react@19.3.1))(typescript@7.1.2)
       typescript:
         specifier: ^7.1.2
         version: 7.1.2
@@ -1854,15 +1854,15 @@ packages:
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
 
-  storybook-builder-rsbuild@4.0.1:
-    resolution: {integrity: sha512-6tZ/b/UVIkAEH2p8Lyqn6k/7EslI+fOUY7J4HelPXA0TWbKXlcu1MfUWwqnGDk/rM+8apk4xBwLyrt8gpVJ4rQ==}
+  storybook-builder-rsbuild@4.0.2:
+    resolution: {integrity: sha512-QJ0QZAAtsPZ6b7OTc+uqacVgN0SWdgcQNmM/y2Jp9OKZ7vZxw2CUd2YCHLf5a1dRetD+KvitsSZJwhJvG6cpoQ==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       '@rsbuild/core': ^2.0.0
-      storybook: ^11.0.2
+      storybook: ^11.0.5
 
-  storybook-react-rsbuild@4.0.1:
-    resolution: {integrity: sha512-xvbAXq0+VX/L4d9pnVyj/0L9vHFPZFM65jPgNWzE/gx9GabRJxp+ZTJYhxvo4Dk/Lgpjnlzzg3ScdxseuE9Niw==}
+  storybook-react-rsbuild@4.0.2:
+    resolution: {integrity: sha512-LjGJ+t/2/9SlEe2eCk/ZOHNTMJDvbw2vmyBBScSORo32qTZK4q/sw+pFXlB6020Yo7IU2XTG9m27KyYo1k826g==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       '@rsbuild/core': ^2.0.0
@@ -1870,7 +1870,7 @@ packages:
       react-docgen: ^8.0.2
       react-docgen-typescript: ^2.2.2
       react-dom: ^18.0.0 || ^19.0.0
-      storybook: ^11.0.2
+      storybook: ^11.0.5
       typescript: ^5.9.0 || ^6.0.0 || ^7.0.0
     peerDependenciesMeta:
       react-docgen:
@@ -3564,7 +3564,7 @@ snapshots:
 
   std-env@4.3.0: {}
 
-  storybook-builder-rsbuild@4.0.1(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(storybook@11.0.8(@types/react@19.3.4)(react@19.3.1))(typescript@7.1.2):
+  storybook-builder-rsbuild@4.0.2(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(storybook@11.0.8(@types/react@19.3.4)(react@19.3.1))(typescript@7.1.2):
     dependencies:
       '@rsbuild/core': 2.3.10
       '@rsbuild/plugin-type-check': 1.6.1(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(typescript@7.1.2)
@@ -3591,7 +3591,7 @@ snapshots:
       - '@typescript/native-preview'
       - typescript
 
-  storybook-react-rsbuild@4.0.1(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.8(@types/react@19.3.4)(react@19.3.1))(typescript@7.1.2):
+  storybook-react-rsbuild@4.0.2(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.8(@types/react@19.3.4)(react@19.3.1))(typescript@7.1.2):
     dependencies:
       '@rollup/pluginutils': 5.6.1
       '@rsbuild/core': 2.3.10
@@ -3601,7 +3601,7 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       resolve: 1.22.14
       storybook: 11.0.8(@types/react@19.3.4)(react@19.3.1)
-      storybook-builder-rsbuild: 4.0.1(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(storybook@11.0.8(@types/react@19.3.4)(react@19.3.1))(typescript@7.1.2)
+      storybook-builder-rsbuild: 4.0.2(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(storybook@11.0.8(@types/react@19.3.4)(react@19.3.1))(typescript@7.1.2)
       tsconfig-paths: 4.2.0
       typescript: 7.1.2
     transitivePeerDependencies:
