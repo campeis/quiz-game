@@ -30,7 +30,7 @@
 		"@types/react-dom": "^19.3.0",
 		"jsdom": "^31.3.0",
 		"react-refresh": "^0.19.0",
-		"storybook": "^11.0.7",
+		"storybook": "^11.0.8",
 		"storybook-react-rsbuild": "^4.0.1",
 		"typescript": "^7.1.2",
 		"vite": "^8.4.5",
